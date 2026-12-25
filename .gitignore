@@ -1,0 +1,8 @@
+# local only
+proba/
+tools/
+README.md
+assets/img/*
+!assets/img/ricar.svg
+!assets/img/ricar-byal.svg
+assets/walk/vhod.webp

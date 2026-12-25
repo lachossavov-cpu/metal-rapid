@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Метал Рапид, Костенец: CNC струговане и фрезоване</title>
+<meta name="description" content="Разходете се из цеха на Метал Рапид в Костенец. CNC струговане и фрезоване на детайли от стомана и месинг, до Ø580 × 2000 мм. Проверете дали вашият детайл ще се побере.">
+<!-- Маха се, когато клиентът одобри сайта -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0e10">
+<meta property="og:title" content="Метал Рапид: разходка из цеха">
+<meta property="og:description" content="CNC струговане и фрезоване в Костенец, от 1990 г.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lachossavov-cpu.github.io/metal-rapid/">
+<meta property="og:image" content="https://lachossavov-cpu.github.io/metal-rapid/assets/og-3d.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="assets/img/ricar.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/mr-zaglavie.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/walk/nachalo.webp?v=20" as="image" media="(min-aspect-ratio:74/100)">
+<link rel="preload" href="assets/walk/nachalo-s.webp?v=20" as="image" media="(max-aspect-ratio:74/100)">
+<link rel="stylesheet" href="assets/site.css?v=20">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Метал Рапид ЕООД","foundingDate":"1990","description":"CNC струговане и фрезоване, заваряване, пресоване и нестандартно оборудване.","telephone":["+359899665685","+359897953901"],"email":"metalrapid@gbg.bg","address":{"@type":"PostalAddress","streetAddress":"ул. „Патриарх Евтимий“ 62","addressLocality":"Костенец","postalCode":"2042","addressCountry":"BG"},"url":"https://metalrapid.com/"}
+</script>
+</head>
+<body>
+<a class="skip" href="#firma">Към описанието на фирмата</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#walk" aria-label="Метал Рапид, начало"><img src="assets/img/ricar-byal.svg" alt="" width="62" height="44"><span>МЕТАЛ - РАПИД</span></a>
+  <div class="top-act">
+    <a class="tel" href="tel:+359899665685">0899 665 685</a>
+    <a class="btn" href="#zapitvane">Изпратете чертеж</a>
+  </div>
+</header>
+
+<main>
+<section class="walk" id="walk" aria-label="Разходка из цеха">
+  <div class="stage" id="stage">
+    <picture><source media="(max-aspect-ratio:74/100)" srcset="assets/walk/nachalo-s.webp?v=20"><img class="poster" src="assets/walk/nachalo.webp?v=20" alt="Стоманен детайл с винтови канали и отвор по оста" width="1920" height="1080"></picture>
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <div class="work" id="work" aria-hidden="true"></div>
+    <svg class="work dim" id="dim" aria-hidden="true"></svg>
+    <svg id="hot" class="hot" viewBox="0 0 1920 1080" role="group" aria-label="Готови детайли на рафта"></svg>
+    <div class="tag" id="tag" aria-hidden="true"></div>
+
+    <div class="cap hero on" data-at="vhod">
+      <h1>CNC струговане и фрезоване</h1>
+      <p>Костенец, от 1990 г. Превъртете надолу и влезте в цеха през детайла.</p>
+      <a class="kam-firma" href="#firma">Повече за фирмата</a>
+    </div>
+    <div class="cap raft" data-at="raft">
+      <h2>Изработено тук</h2>
+      <p><span class="mouse">Посочете детайл и цъкнете, за да го разгледате.</span><span class="touch">Докоснете детайл. Плъзнете настрани за останалите.</span></p>
+    </div>
+
+    <div class="mtitle" id="mtitle" aria-live="polite"><strong></strong><span></span></div>
+
+    <div class="panel" id="panel" aria-label="Размери и проверка на детайла">
+      <div class="p-size"><small id="pLab"></small><b id="pMax"></b><p id="pWhat"></p></div>
+      <form class="p-fit" id="fit">
+        <h3>Ще се побере ли вашият детайл?</h3>
+        <div id="fitFields" class="fields"></div>
+      </form>
+      <div class="p-out">
+        <svg id="draw" viewBox="0 0 340 132" aria-hidden="true"></svg>
+        <p class="verdict" id="verdict" role="status"></p>
+        <div class="p-act"><button type="button" class="btn small" id="useSize">Запитване с този размер</button><button type="button" class="link" id="other" hidden></button></div>
+      </div>
+    </div>
+
+    <nav class="stops" id="stops" aria-label="Спирки в цеха"></nav>
+    <div class="load" id="load" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="firma" id="firma">
+  <div class="in two">
+    <div>
+      <h2>В Костенец от 1990 г.</h2>
+      <p>Метал Рапид обработва метал по чертеж: от един детайл до серия. Фирмата е основана от Ленчо Момчилов. Днес я управлява инж. Румен Момчилов.</p>
+      <p>На склад държим над 30 тона стомана. При серийните детайли машините повтарят размера с точност ±0,002 мм.</p>
+      <p>Работим за Shift Power от Англия, Hafo от Австрия, Данфосс България, Оранов, Ултрафлекс, Ивком-63 и Индекс 6.</p>
+    </div>
+    <img src="assets/walk/ceh.webp?v=20" alt="Залата с DOOSAN PUMA и прозорците към двора" width="1400" height="875" loading="lazy">
+  </div>
+</section>
+
+<section class="raboti" id="raboti">
+  <div class="in">
+    <h2>Какво правим</h2>
+    <dl>
+      <div><dt>Струговане</dt><dd>На CNC и универсален струг, до Ø580 × 2000 мм.</dd></div>
+      <div><dt>Фрезоване</dt><dd>Вертикален обработващ център и универсална фреза.</dd></div>
+      <div><dt>Пробиване</dt><dd>Отвори по ваш чертеж.</dd></div>
+      <div><dt>Заваряване</dt><dd>MIG и MMA с апарати KEMPPI.</dd></div>
+      <div><dt>Пресоване</dt><dd>Преси до 25 тона.</dd></div>
+      <div><dt>Нестандартно оборудване</dt><dd>Изработваме го по ваше задание.</dd></div>
+    </dl>
+    <div class="tbl">
+      <table>
+        <caption>Всички машини</caption>
+        <thead><tr><th scope="col">Машина</th><th scope="col">До размер, мм</th><th scope="col">Вид</th></tr></thead>
+        <tbody id="mash"></tbody>
+      </table>
+    </div>
+    <p class="fine">* По данни на производителя.</p>
+  </div>
+</section>
+
+<section class="kont" id="zapitvane">
+  <div class="in two">
+    <div>
+      <h2>Запитване или час за посещение</h2>
+      <p>Напишете какъв детайл ви трябва или кога искате да дойдете. Отваря се готов имейл, към който добавяте чертежа.</p>
+      <p class="phones"><a href="tel:+359899665685">0899 665 685</a><a href="tel:+359897953901">0897 953 901</a></p>
+      <p><a href="mailto:metalrapid@gbg.bg">metalrapid@gbg.bg</a></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%20%D0%A0%D0%B0%D0%BF%D0%B8%D0%B4%20%D0%9A%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D0%B5%D1%86" target="_blank" rel="noopener">с. Костенец 2042, ул. „Патриарх Евтимий“ 62</a></p>
+    </div>
+    <form id="ask" class="ask">
+      <fieldset><legend>Какво ви трябва</legend>
+        <label class="pick"><input type="radio" name="vid" value="Оферта" checked><span>Оферта за детайл</span></label>
+        <label class="pick"><input type="radio" name="vid" value="Посещение в цеха"><span>Час за посещение</span></label>
+      </fieldset>
+      <label>Име или фирма<input name="ime" type="text" autocomplete="name" required></label>
+      <label>Телефон<input name="tel" type="tel" autocomplete="tel" required></label>
+      <label class="o">Материал<input name="mat" type="text" placeholder="стомана, месинг, алуминий"></label>
+      <label class="o">Брой<input name="broi" type="number" min="1" inputmode="numeric"></label>
+      <label class="v" hidden>Ден<input name="den" type="date"></label>
+      <label class="v" hidden>Час<input name="chas" type="time" step="1800"></label>
+      <label class="w">Детайл и размери<textarea name="opis" id="opis" rows="4"></textarea></label>
+      <div class="w send"><button class="btn" type="submit">Подгответе имейла</button><button class="link" type="button" id="copy">Копирайте текста</button></div>
+      <p class="w state" id="askState" role="status"></p>
+    </form>
+  </div>
+  <footer class="in foot">
+    <span class="brand"><img src="assets/img/ricar-byal.svg" alt="" width="51" height="36"><span>МЕТАЛ - РАПИД</span></span>
+    <span>Проект по ПРСР № BG06RDNP001-19.501-0005-C01</span>
+  </footer>
+</section>
+</main>
+
+<dialog id="part" class="part" aria-labelledby="partName">
+  <div class="see" id="see" tabindex="0" role="img" aria-label="Триизмерен модел на детайла. Завъртате го със стрелките."></div>
+  <img id="partImg" class="shot" src="data:," alt="" width="900" height="900">
+  <p class="turn" id="turn"><svg viewBox="0 0 48 24" width="48" height="24" aria-hidden="true"><path d="M8 5C-1 9 3 19 24 19s25-10 16-14M8 5l1 8M8 5L0 6M40 5l-1 8M40 5l8 1" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>Влачете, за да завъртите</p>
+  <div class="part-t" id="partT">
+    <h2 id="partName"></h2>
+    <p id="partHow"></p>
+    <div class="part-a"><button type="button" class="btn" id="partAsk">Искам подобен детайл</button><div class="part-n"><button type="button" id="partPrev">Предишен</button><button type="button" id="partNext">Следващ</button></div></div>
+  </div>
+  <figure class="real" id="real"><img id="realImg" src="data:," alt="" width="900" height="900"><figcaption>На рафта</figcaption></figure>
+  <button type="button" class="x" id="partX" aria-label="Затворете"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.6"/></svg></button>
+</dialog>
+
+<script src="assets/walk/data.js?v=20"></script>
+<script src="assets/walk/parts.js?v=20"></script>
+<script src="assets/walk.js?v=20"></script>
+<script src="assets/site.js?v=20"></script>
+</body>
+</html>
